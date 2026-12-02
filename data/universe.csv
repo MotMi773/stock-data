@@ -14,8 +14,8 @@ US,LLY,Eli Lilly and Company,12
 US,WMT,Walmart Inc.,13
 US,SKHY,SK hynix Inc.,14
 US,JPM,JPMorgan Chase & Co.,15
-US,V,Visa Inc.,16
-US,MU,"Micron Technology, Inc.",17
+US,MU,"Micron Technology, Inc.",16
+US,V,Visa Inc.,17
 US,AMD,"Advanced Micro Devices, Inc.",18
 US,XOM,ExxonMobil Holdings Corporation,19
 US,JNJ,Johnson & Johnson,20
@@ -23,90 +23,90 @@ US,MA,Mastercard Incorporated,21
 US,ABBV,AbbVie Inc.,22
 US,ASML,ASML Holding N.V.,23
 US,COST,Costco Wholesale Corporation,24
-US,CVX,Chevron Corporation,25
-US,KO,The Coca-Cola Company,26
-US,PLTR,Palantir Technologies Inc.,27
+US,PLTR,Palantir Technologies Inc.,25
+US,CVX,Chevron Corporation,26
+US,KO,The Coca-Cola Company,27
 US,PG,The Procter & Gamble Company,28
 US,CSCO,"Cisco Systems, Inc.",29
 US,HD,"The Home Depot, Inc.",30
 US,MRK,"Merck & Co., Inc.",31
-US,ORCL,Oracle Corporation,32
-US,GE,GE Aerospace,33
-US,BAC,Bank of America Corporation,34
+US,GE,GE Aerospace,32
+US,BAC,Bank of America Corporation,33
+US,ORCL,Oracle Corporation,34
 US,PANW,"Palo Alto Networks, Inc.",35
 US,UNH,UnitedHealth Group Incorporated,36
 US,INTC,Intel Corporation,37
-US,PM,Philip Morris International Inc.,38
+US,AZN,AstraZeneca PLC,38
 US,NVS,Novartis AG,39
-US,QH,Quhuo Limited,40
-US,AZN,AstraZeneca PLC,41
-US,HSBC,HSBC Holdings plc,42
+US,PM,Philip Morris International Inc.,40
+US,HSBC,HSBC Holdings plc,41
+US,QH,Quhuo Limited,42
 US,SHEL,Shell plc,43
 US,MS,Morgan Stanley,44
 US,RTX,RTX Corporation,45
-US,AMAT,"Applied Materials, Inc.",46
-US,CAT,Caterpillar Inc.,47
-US,RY,Royal Bank of Canada,48
+US,CAT,Caterpillar Inc.,46
+US,AMAT,"Applied Materials, Inc.",47
+US,AMGN,Amgen Inc.,48
 US,TXN,Texas Instruments Incorporated,49
-US,TMO,Thermo Fisher Scientific Inc.,50
-US,NFLX,"Netflix, Inc.",51
-US,AMGN,Amgen Inc.,52
-US,TM,Toyota Motor Corporation,53
-US,LRCX,Lam Research Corporation,54
-US,WFC,Wells Fargo & Company,55
-US,LIN,Linde plc,56
-US,CRWD,"CrowdStrike Holdings, Inc.",57
-US,GS,"The Goldman Sachs Group, Inc.",58
-US,SAP,SAP SE,59
+US,RY,Royal Bank of Canada,50
+US,TMO,Thermo Fisher Scientific Inc.,51
+US,TM,Toyota Motor Corporation,52
+US,LRCX,Lam Research Corporation,53
+US,WFC,Wells Fargo & Company,54
+US,ANET,"Arista Networks, Inc.",55
+US,NFLX,"Netflix, Inc.",56
+US,GS,"The Goldman Sachs Group, Inc.",57
+US,LIN,Linde plc,58
+US,CRWD,"CrowdStrike Holdings, Inc.",59
 US,IBM,International Business Machines Corporation,60
-US,ANET,"Arista Networks, Inc.",61
+US,SAP,SAP SE,61
 US,MUFG,"Mitsubishi UFJ Financial Group, Inc.",62
-US,DIS,The Walt Disney Company,63
-US,BABA,Alibaba Group Holding Limited,64
-US,GILD,"Gilead Sciences, Inc.",65
-US,AXP,American Express Company,66
-US,DELL,Dell Technologies Inc.,67
+US,DELL,Dell Technologies Inc.,63
+US,DIS,The Walt Disney Company,64
+US,BABA,Alibaba Group Holding Limited,65
+US,GILD,"Gilead Sciences, Inc.",66
+US,AXP,American Express Company,67
 US,GEV,GE Vernova Inc.,68
-US,MCD,McDonald's Corporation,69
-US,VZ,Verizon Communications Inc.,70
-US,APH,Amphenol Corporation,71
-US,C,Citigroup Inc.,72
+US,APH,Amphenol Corporation,69
+US,C,Citigroup Inc.,70
+US,VZ,Verizon Communications Inc.,71
+US,TTE,TotalEnergies SE,72
 US,PEP,"PepsiCo, Inc.",73
-US,KLAC,KLA Corporation,74
-US,TD,The Toronto-Dominion Bank,75
-US,TTE,TotalEnergies SE,76
+US,MCD,McDonald's Corporation,74
+US,KLAC,KLA Corporation,75
+US,TD,The Toronto-Dominion Bank,76
 US,BHP,BHP Group Limited,77
-US,ABT,Abbott Laboratories,78
-US,ARM,Arm Holdings plc,79
-US,QCOM,QUALCOMM Incorporated,80
-US,NVO,Novo Nordisk A/S,81
-US,WELL,Welltower Inc.,82
+US,ARM,Arm Holdings plc,78
+US,ABT,Abbott Laboratories,79
+US,NEE,"NextEra Energy, Inc.",80
+US,SHOP,Shopify Inc.,81
+US,TMUS,"T-Mobile US, Inc.",82
 US,BLK,"BlackRock, Inc.",83
-US,TMUS,"T-Mobile US, Inc.",84
-US,NEE,"NextEra Energy, Inc.",85
-US,UNP,Union Pacific Corporation,86
-US,DE,Deere & Company,87
-US,SHOP,Shopify Inc.,88
-US,SAN,"Banco Santander, S.A.",89
-US,ADI,"Analog Devices, Inc.",90
+US,NVO,Novo Nordisk A/S,84
+US,UNP,Union Pacific Corporation,85
+US,QCOM,QUALCOMM Incorporated,86
+US,WELL,Welltower Inc.,87
+US,DE,Deere & Company,88
+US,ADI,"Analog Devices, Inc.",89
+US,SAN,"Banco Santander, S.A.",90
 US,COP,ConocoPhillips,91
 US,PFE,Pfizer Inc.,92
-US,SONY,Sony Group Corporation,93
-US,SCHW,The Charles Schwab Corporation,94
-US,DHR,Danaher Corporation,95
-US,CRM,"Salesforce, Inc.",96
-US,T,AT&T Inc.,97
-US,TJX,"The TJX Companies, Inc.",98
-US,BUD,Anheuser-Busch InBev SA/NV,99
-US,ISRG,"Intuitive Surgical, Inc.",100
+US,SCHW,The Charles Schwab Corporation,93
+US,DHR,Danaher Corporation,94
+US,CRM,"Salesforce, Inc.",95
+US,SONY,Sony Group Corporation,96
+US,BUD,Anheuser-Busch InBev SA/NV,97
+US,T,AT&T Inc.,98
+US,TJX,"The TJX Companies, Inc.",99
+US,SMFG,"Sumitomo Mitsui Financial Group, Inc.",100
 KR,005930,삼성전자,1
 KR,000660,SK하이닉스,2
 KR,402340,SK스퀘어,3
 KR,373220,LG에너지솔루션,4
 KR,009150,삼성전기,5
 KR,207940,삼성바이오로직스,6
-KR,005380,현대차,7
-KR,032830,삼성생명,8
+KR,032830,삼성생명,7
+KR,005380,현대차,8
 KR,105560,KB금융,9
 KR,068270,셀트리온,10
 KR,028260,삼성물산,11
@@ -123,20 +123,20 @@ KR,035420,NAVER,21
 KR,000810,삼성화재,22
 KR,066570,LG전자,23
 KR,316140,우리금융지주,24
-KR,011200,HMM,25
-KR,010120,LS ELECTRIC,26
+KR,010120,LS ELECTRIC,25
+KR,011200,HMM,26
 KR,005490,POSCO홀딩스,27
 KR,298040,효성중공업,28
 KR,180640,한진칼,29
-KR,033780,KT&G,30
-KR,267260,HD현대일렉트릭,31
+KR,267260,HD현대일렉트릭,30
+KR,033780,KT&G,31
 KR,010130,고려아연,32
-KR,015760,한국전력,33
-KR,009540,HD한국조선해양,34
-KR,018260,삼성에스디에스,35
-KR,096770,SK이노베이션,36
-KR,042700,한미반도체,37
-KR,003670,포스코퓨처엠,38
+KR,009540,HD한국조선해양,33
+KR,015760,한국전력,34
+KR,042700,한미반도체,35
+KR,018260,삼성에스디에스,36
+KR,003670,포스코퓨처엠,37
+KR,096770,SK이노베이션,38
 KR,051910,LG화학,39
 KR,086280,현대글로비스,40
 KR,024110,기업은행,41
@@ -144,58 +144,58 @@ KR,042660,한화오션,42
 KR,017670,SK텔레콤,43
 KR,010140,삼성중공업,44
 KR,003550,LG,45
-KR,006800,미래에셋증권,46
-KR,035720,카카오,47
+KR,035720,카카오,46
+KR,006800,미래에셋증권,47
 KR,196170,알테오젠,48
 KR,278470,에이피알,49
 KR,028050,삼성E&A,50
 KR,272210,한화시스템,51
-KR,010950,S-Oil,52
-KR,003490,대한항공,53
-KR,277810,레인보우로보틱스,54
+KR,003490,대한항공,52
+KR,010950,S-Oil,53
+KR,030200,KT,54
 KR,323410,카카오뱅크,55
-KR,030200,KT,56
+KR,277810,레인보우로보틱스,56
 KR,307950,현대오토에버,57
-KR,005830,DB손해보험,58
-KR,047810,한국항공우주,59
+KR,047810,한국항공우주,58
+KR,005830,DB손해보험,59
 KR,267250,HD현대,60
-KR,086520,에코프로,61
+KR,079550,LIG디펜스앤에어로스페이스,61
 KR,247540,에코프로비엠,62
-KR,079550,LIG디펜스앤에어로스페이스,63
+KR,086520,에코프로,63
 KR,003230,삼양식품,64
-KR,0126Z0,삼성에피스홀딩스,65
-KR,259960,크래프톤,66
-KR,005940,NH투자증권,67
-KR,000150,두산,68
+KR,000150,두산,65
+KR,0126Z0,삼성에피스홀딩스,66
+KR,259960,크래프톤,67
+KR,005940,NH투자증권,68
 KR,071050,한국금융지주,69
-KR,000720,현대건설,70
-KR,047050,포스코인터내셔널,71
+KR,047050,포스코인터내셔널,70
+KR,000720,현대건설,71
 KR,443060,HD현대마린솔루션,72
 KR,090430,아모레퍼시픽,73
-KR,352820,하이브,74
-KR,036930,주성엔지니어링,75
-KR,016360,삼성증권,76
-KR,064400,LG씨엔에스,77
-KR,064350,현대로템,78
-KR,000500,가온전선,79
-KR,011070,LG이노텍,80
-KR,326030,SK바이오팜,81
-KR,161390,한국타이어앤테크놀로지,82
-KR,078930,GS,83
+KR,000500,가온전선,74
+KR,352820,하이브,75
+KR,036930,주성엔지니어링,76
+KR,064350,현대로템,77
+KR,011070,LG이노텍,78
+KR,064400,LG씨엔에스,79
+KR,326030,SK바이오팜,80
+KR,016360,삼성증권,81
+KR,078930,GS,82
+KR,161390,한국타이어앤테크놀로지,83
 KR,021240,코웨이,84
-KR,039490,키움증권,85
+KR,006260,LS,85
 KR,128940,한미약품,86
-KR,032640,LG유플러스,87
-KR,000100,유한양행,88
-KR,006260,LS,89
+KR,039490,키움증권,87
+KR,032640,LG유플러스,88
+KR,000100,유한양행,89
 KR,007660,이수페타시스,90
-KR,029780,삼성카드,91
-KR,009830,한화솔루션,92
+KR,009830,한화솔루션,91
+KR,029780,삼성카드,92
 KR,047040,대우건설,93
-KR,241560,두산밥캣,94
-KR,377300,카카오페이,95
-KR,088980,맥쿼리인프라,96
-KR,222800,심텍,97
-KR,175330,JB금융지주,98
-KR,000250,삼천당제약,99
-KR,108490,로보티즈,100
+KR,377300,카카오페이,94
+KR,222800,심텍,95
+KR,241560,두산밥캣,96
+KR,088980,맥쿼리인프라,97
+KR,000250,삼천당제약,98
+KR,175330,JB금융지주,99
+KR,271560,오리온,100
