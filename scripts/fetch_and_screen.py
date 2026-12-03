@@ -308,7 +308,7 @@ for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
     mix = []
     for x in cands:
         v = indicators17(x['methods'], x['symbol'])
-        mix.append(dict(x, ind=dict(zip(METHOD_KEYS + CASH_KEYS, v)), chart_sum=sum(v[:8]), cash_sum=sum(v[8:]),
+        mix.append(dict(x, ind=dict(zip(METHOD_KEYS + CASH_KEYS, v)), chart_sum=sum(v[:8]), cash_sum=sum(v[8:]), cash_pos=sum(a > 0 for a in v[8:]), cash_neg=sum(a < 0 for a in v[8:]),
                         cash_missing=all(c is None for c, _ in (cash_sig.get(x['symbol']) or cash_signals(None)).values()),
                         eq_score=mix_score(v), reg_score=mix_score(v, reg_w) if reg_w else None))
     picks[mk + '_MIX'] = sorted(mix, key=lambda x: (-x['eq_score'], -x['score']))[:10]
