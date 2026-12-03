@@ -9,6 +9,7 @@ Outputs (committed by the GitHub Action):
                              excluding weak cash flow (OCF <= 0 or OCF/NI < 0.8) when data/fundamentals.json has the symbol
                              + US_MIX / KR_MIX: 10 names per market by the 17-indicator equal-weight score (0-100)
                              + US_REG / KR_REG: same, with weights from data/weights.json (scripts/weights.py backtest)
+                             + *_MIXV / *_REGV: 저평가 고려 기준 = the score above 50% + value_pts (discount, 52w range, EV/EBITDA) 50%
   data/cash_signals.json     9 cash-flow readings (긍정/중립/부정 + note) for every symbol in fundamentals.json
   data/status.json           what worked / failed this run
 """
@@ -278,6 +279,20 @@ def mix_score(x, w=None):
     return round((sum(a * b for a, b in zip(x, ws)) / sum(abs(v) for v in ws) + 1) * 50, 1)
 
 
+def value_pts(z, cash):
+    """저평가 점수 0~100: 52주 고점 대비 할인 50% + 52주 범위 하단 25% + EV/EBITDA 25% (없으면 중립).
+    할인은 −30%에서 만점, −45%까지 유지, 그보다 깊으면 붕괴 위험으로 보고 −70%에서 0."""
+    if not z:
+        return None
+    d = z['off_high']
+    disc = min(d / 0.30, 1) if d <= 0.45 else max(0.0, 1 - (d - 0.45) / 0.25)
+    ev = (cash or {}).get('ev_ebitda')
+    evs = 0.5 if ev is None else max(0.0, min(1.0, (30 - ev) / 24))
+    return round(100 * (0.5 * disc + 0.25 * (1 - z['range_pos']) + 0.25 * evs), 1)
+
+
+assert value_pts({'off_high': 0.3, 'range_pos': 0, 'ev_ebitda': 0}, {'ev_ebitda': 6}) == 100
+assert value_pts({'off_high': 0.7, 'range_pos': 1}, {'ev_ebitda': 30}) == 0 and value_pts(None, None) is None
 assert mix_score([1] * 17) == 100 and mix_score([-1] * 17) == 0 and mix_score([0] * 17) == 50
 assert mix_score([1] + [0] * 16, {'다우 이론': 0.5, 'RSI': -0.5}) == 75
 
@@ -310,9 +325,15 @@ for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
         v = indicators17(x['methods'], x['symbol'])
         mix.append(dict(x, ind=dict(zip(METHOD_KEYS + CASH_KEYS, v)), chart_sum=sum(v[:8]), cash_sum=sum(v[8:]), cash_pos=sum(a > 0 for a in v[8:]), cash_neg=sum(a < 0 for a in v[8:]),
                         cash_missing=all(c is None for c, _ in (cash_sig.get(x['symbol']) or cash_signals(None)).values()),
-                        eq_score=mix_score(v), reg_score=mix_score(v, reg_w) if reg_w else None))
-    picks[mk + '_MIX'] = sorted(mix, key=lambda x: (-x['eq_score'], -x['score']))[:10]
-    picks[mk + '_REG'] = sorted(mix, key=lambda x: (-x['reg_score'], -x['score']))[:10] if reg_w else []
+                        eq_score=mix_score(v), reg_score=mix_score(v, reg_w) if reg_w else None,
+                        value_pts=value_pts(x['zone'], x['cash'])))
+    for x in mix:  # 저평가 고려 기준 = 종합 점수 50% + 저평가 점수 50%
+        vp = x['value_pts']
+        x['eq_value'] = None if vp is None else round((x['eq_score'] + vp) / 2, 1)
+        x['reg_value'] = None if vp is None or x['reg_score'] is None else round((x['reg_score'] + vp) / 2, 1)
+    top = lambda key: sorted([x for x in mix if x[key] is not None], key=lambda x: (-x[key], -x['score']))[:10]
+    picks[mk + '_MIX'], picks[mk + '_MIXV'] = top('eq_score'), top('eq_value')
+    picks[mk + '_REG'], picks[mk + '_REGV'] = (top('reg_score'), top('reg_value')) if reg_w else ([], [])
 
 # Gold / base metals / short-term bonds: best N per category (held ones included, marked)
 alt_picks = []
