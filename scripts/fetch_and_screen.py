@@ -5,7 +5,8 @@ Outputs (committed by the GitHub Action):
   data/universe.csv          market,symbol,name,rank
   data/signals.json          8-method signals for every symbol fetched
   data/picks.json            top 10 not-held names per market (US, KR) + ALT: top 2 per category (gold, base metals, short bonds)
-                             + US_DIP / KR_DIP: 10 names per market with healthy trend but price well off the 52-week high (덜 오른 후보)
+                             + US_DIP / KR_DIP: 10 names per market with healthy trend but price well off the 52-week high (덜 오른 후보),
+                             excluding weak cash flow (OCF <= 0 or OCF/NI < 0.8) when data/fundamentals.json has the symbol
   data/status.json           what worked / failed this run
 """
 import json, os, sys, time, datetime as dt
@@ -242,6 +243,16 @@ for s in signals:
     except Exception as e:
         status['errors'].append(f'zone {s}: {e}')
 
+# weekly cash-flow metrics (scripts/fundamentals.py); missing file or symbol -> no cash filter for it
+fpath = os.path.join(DATA, 'fundamentals.json')
+fund = json.load(open(fpath, encoding='utf-8')).get('data', {}) if os.path.exists(fpath) else {}
+
+
+def weak_cash(s):
+    f = fund.get(s)
+    return bool(f) and ((f.get('ocf') or 0) <= 0 or (f.get('ocf_ni') is not None and f['ocf_ni'] < 0.8))
+
+
 picks = {}
 for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
     cands = []
@@ -251,14 +262,14 @@ for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
         sc, pos, neg = score(signals[s])
         cands.append({"symbol": s, "name": signals[s]['name'], "score": round(sc, 2), "positive": pos, "negative": neg,
                       "asof": signals[s]['asof'], "close": signals[s]['close'], "methods": signals[s]['methods'],
-                      "zone": zones.get(s)})
+                      "zone": zones.get(s), "cash": fund.get(s)})
     cands.sort(key=lambda x: (-x['score'], -x['positive']))
     picks[mk] = cands[:10]
     # 덜 오른 후보: 신호가 무너지지 않았고(score>=0, 부정<=3) 52주 고점보다 10~45% 낮고 RSI<=60
     dips = []
     for x in cands:
         z = x['zone']
-        if not z or x['score'] < 0 or x['negative'] > 3:
+        if not z or x['score'] < 0 or x['negative'] > 3 or weak_cash(x['symbol']):
             continue
         if not (0.10 <= z['off_high'] <= 0.45) or z['rsi14'] > 60:
             continue
