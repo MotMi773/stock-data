@@ -9,6 +9,7 @@ Per symbol: latest fiscal year figures + ratios + cash_score 0-5:
   +1 free cash flow > 0
   +1 FCF positive in >= 3 of the last 4 years (or every year available, min 2)
   +1 net debt / EBITDA < 2 (net cash counts)
+Financial-sector companies get cash_score None (operating cash flow is not meaningful for banks/insurers).
 """
 import json, os, sys, time
 import pandas as pd
@@ -127,6 +128,9 @@ if __name__ == '__main__':
                             same_ccy=bool(fin_ccy and px_ccy and fin_ccy == px_ccy))
                 if m:
                     m['currency'] = fin_ccy
+                    if info.get('sector') == 'Financial Services':  # bank/insurer cash flow follows deposits and loans, not operations
+                        m['financial'] = True
+                        m['cash_score'] = None
                     out[sym] = m
                 break
             except Exception as e:

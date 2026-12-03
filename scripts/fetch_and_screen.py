@@ -250,7 +250,7 @@ fund = json.load(open(fpath, encoding='utf-8')).get('data', {}) if os.path.exist
 
 def weak_cash(s):
     f = fund.get(s)
-    return bool(f) and ((f.get('ocf') or 0) <= 0 or (f.get('ocf_ni') is not None and f['ocf_ni'] < 0.8))
+    return bool(f) and not f.get('financial') and ((f.get('ocf') or 0) <= 0 or (f.get('ocf_ni') is not None and f['ocf_ni'] < 0.8))
 
 
 picks = {}
