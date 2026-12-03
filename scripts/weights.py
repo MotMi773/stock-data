@@ -77,7 +77,7 @@ def ridge(X, y, lam=RIDGE):
 
 def mean_ic(p, w):
     s = p[KEYS].to_numpy() @ w
-    ics = [pd.Series(s[g.index]).corr(pd.Series(g['y'].to_numpy()), method='spearman')
+    ics = [pd.Series(s[g.index]).rank().corr(pd.Series(g['y'].to_numpy()).rank())  # Spearman without scipy
            for _, g in p.reset_index(drop=True).groupby(['date', 'mk']) if len(g) >= 10]
     ics = [v for v in ics if pd.notna(v)]
     return round(float(np.mean(ics)), 4) if ics else None, len(ics)
