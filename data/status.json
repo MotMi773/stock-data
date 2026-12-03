@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-03T08:50:53.264414Z",
+ "run_at": "2026-12-03T10:04:37.585657Z",
  "errors": [
   "kr listing fdr: market cap missing (0 rows)",
   "kr listing pykrx: \"None of [Index(['종가', '시가총액', '거래량', '거래대금'], dtype='object')] are in the [columns]\""
