@@ -45,6 +45,11 @@
       "symbol": "360750",
       "market": "KR",
       "name": "TIGER 미국S&P500"
+    },
+    {
+      "symbol": "090430",
+      "market": "KR",
+      "name": "아모레퍼시픽"
     }
   ],
   "extra_us": [
