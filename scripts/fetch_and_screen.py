@@ -7,6 +7,7 @@ Outputs (committed by the GitHub Action):
   data/picks.json            top 10 not-held names per market (US, KR) + ALT: top 2 per category (gold, base metals, short bonds)
                              + US_DIP / KR_DIP: 10 names per market with healthy trend but price well off the 52-week high (덜 오른 후보),
                              excluding weak cash flow (OCF <= 0 or OCF/NI < 0.8) when data/fundamentals.json has the symbol
+                             + US_MIX / KR_MIX: 10 names per market by chart score (0-50) + cash-flow score (0-50), 1:1
   data/status.json           what worked / failed this run
 """
 import json, os, sys, time, datetime as dt
@@ -253,6 +254,16 @@ def weak_cash(s):
     return bool(f) and not f.get('financial') and ((f.get('ocf') or 0) <= 0 or (f.get('ocf_ni') is not None and f['ocf_ni'] < 0.8))
 
 
+def mix_score(chart, cash):
+    """chart score range is -5..9 (8 methods: pos - 0.5*neg, +1 trend, -1 overheat); cash score 0..5.
+    Missing cash score (financials, no statements) counts as neutral 2.5."""
+    c = max(0.0, min(1.0, (chart + 5) / 14)) * 50
+    f = (2.5 if cash is None else cash) / 5 * 50
+    return {"chart_pts": round(c, 1), "cash_pts": round(f, 1), "mix_score": round(c + f, 1), "cash_missing": cash is None}
+
+
+assert mix_score(9, 5)['mix_score'] == 100 and mix_score(-5, 0)['mix_score'] == 0 and mix_score(2, None)['mix_score'] == 50
+
 picks = {}
 for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
     cands = []
@@ -276,6 +287,10 @@ for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
         dips.append(dict(x, dip_score=dip_score(x['score'], z), dip_type=dip_type(z)))
     dips.sort(key=lambda x: (-x['dip_score'], -x['score']))
     picks[mk + '_DIP'] = dips[:10]
+    # 종합 추천: 차트 점수와 현금흐름 점수를 각각 0~50점으로 환산해 1:1 합산 (0~100)
+    mix = [dict(x, **mix_score(x['score'], (x['cash'] or {}).get('cash_score'))) for x in cands]
+    mix.sort(key=lambda x: (-x['mix_score'], -x['score']))
+    picks[mk + '_MIX'] = mix[:10]
 
 # Gold / base metals / short-term bonds: best N per category (held ones included, marked)
 alt_picks = []
