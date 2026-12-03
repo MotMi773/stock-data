@@ -7,7 +7,9 @@ Outputs (committed by the GitHub Action):
   data/picks.json            top 10 not-held names per market (US, KR) + ALT: top 2 per category (gold, base metals, short bonds)
                              + US_DIP / KR_DIP: 10 names per market with healthy trend but price well off the 52-week high (덜 오른 후보),
                              excluding weak cash flow (OCF <= 0 or OCF/NI < 0.8) when data/fundamentals.json has the symbol
-                             + US_MIX / KR_MIX: 10 names per market by chart score (0-50) + cash-flow score (0-50), 1:1
+                             + US_MIX / KR_MIX: 10 names per market by the 17-indicator equal-weight score (0-100)
+                             + US_REG / KR_REG: same, with weights from data/weights.json (scripts/weights.py backtest)
+  data/cash_signals.json     9 cash-flow readings (긍정/중립/부정 + note) for every symbol in fundamentals.json
   data/status.json           what worked / failed this run
 """
 import json, os, sys, time, datetime as dt
@@ -15,6 +17,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(__file__))
 from indicators import analyze  # noqa: E402
+from fundamentals import cash_signals, CASH_KEYS, SIG  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 DATA = os.path.join(ROOT, 'data'); PX = os.path.join(DATA, 'prices')
@@ -254,15 +257,29 @@ def weak_cash(s):
     return bool(f) and not f.get('financial') and ((f.get('ocf') or 0) <= 0 or (f.get('ocf_ni') is not None and f['ocf_ni'] < 0.8))
 
 
-def mix_score(chart, cash):
-    """chart score range is -5..9 (8 methods: pos - 0.5*neg, +1 trend, -1 overheat); cash score 0..5.
-    Missing cash score (financials, no statements) counts as neutral 2.5."""
-    c = max(0.0, min(1.0, (chart + 5) / 14)) * 50
-    f = (2.5 if cash is None else cash) / 5 * 50
-    return {"chart_pts": round(c, 1), "cash_pts": round(f, 1), "mix_score": round(c + f, 1), "cash_missing": cash is None}
+METHOD_KEYS = ['다우 이론', '이동평균', 'RSI', 'MACD', '볼린저', '일목균형표', '엘리어트', '와이코프·거래량']
+VAL = {'긍정': 1, '중립': 0, '부정': -1}
+cash_sig = {s: cash_signals(f) for s, f in fund.items()}
+json.dump({s: {k: {"signal": SIG.get(v), "note": n} for k, (v, n) in c.items()} for s, c in cash_sig.items()},
+          open(os.path.join(DATA, 'cash_signals.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+wpath = os.path.join(DATA, 'weights.json')
+reg_w = json.load(open(wpath, encoding='utf-8')).get('weights') if os.path.exists(wpath) else None
 
 
-assert mix_score(9, 5)['mix_score'] == 100 and mix_score(-5, 0)['mix_score'] == 0 and mix_score(2, None)['mix_score'] == 50
+def indicators17(methods, sym):
+    """17 readings +1/0/-1: 8 chart methods then 9 cash-flow readings (missing = 0)."""
+    cs = cash_sig.get(sym) or cash_signals(None)
+    return [VAL.get(methods[k]['signal'], 0) for k in METHOD_KEYS] + [cs[k][0] or 0 for k in CASH_KEYS]
+
+
+def mix_score(x, w=None):
+    """Weighted sum of the 17 readings mapped to 0-100 (50 = neutral). w: {key: weight}, sum|w| = 1; None = 1/17 each."""
+    ws = [1 / 17] * 17 if w is None else [w.get(k, 0) for k in METHOD_KEYS + CASH_KEYS]
+    return round((sum(a * b for a, b in zip(x, ws)) / sum(abs(v) for v in ws) + 1) * 50, 1)
+
+
+assert mix_score([1] * 17) == 100 and mix_score([-1] * 17) == 0 and mix_score([0] * 17) == 50
+assert mix_score([1] + [0] * 16, {'다우 이론': 0.5, 'RSI': -0.5}) == 75
 
 picks = {}
 for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
@@ -287,10 +304,15 @@ for mk, uni in (('US', [s for s, _ in us]), ('KR', [c for c, _, _ in kr])):
         dips.append(dict(x, dip_score=dip_score(x['score'], z), dip_type=dip_type(z)))
     dips.sort(key=lambda x: (-x['dip_score'], -x['score']))
     picks[mk + '_DIP'] = dips[:10]
-    # 종합 추천: 차트 점수와 현금흐름 점수를 각각 0~50점으로 환산해 1:1 합산 (0~100)
-    mix = [dict(x, **mix_score(x['score'], (x['cash'] or {}).get('cash_score'))) for x in cands]
-    mix.sort(key=lambda x: (-x['mix_score'], -x['score']))
-    picks[mk + '_MIX'] = mix[:10]
+    # 종합 추천: 차트 8 + 현금흐름 9 = 17개 지표(+1/0/-1) 가중합 → 0~100. MIX = 동일 가중, REG = 회귀 추정 가중
+    mix = []
+    for x in cands:
+        v = indicators17(x['methods'], x['symbol'])
+        mix.append(dict(x, ind=dict(zip(METHOD_KEYS + CASH_KEYS, v)), chart_sum=sum(v[:8]), cash_sum=sum(v[8:]),
+                        cash_missing=all(c is None for c, _ in (cash_sig.get(x['symbol']) or cash_signals(None)).values()),
+                        eq_score=mix_score(v), reg_score=mix_score(v, reg_w) if reg_w else None))
+    picks[mk + '_MIX'] = sorted(mix, key=lambda x: (-x['eq_score'], -x['score']))[:10]
+    picks[mk + '_REG'] = sorted(mix, key=lambda x: (-x['reg_score'], -x['score']))[:10] if reg_w else []
 
 # Gold / base metals / short-term bonds: best N per category (held ones included, marked)
 alt_picks = []

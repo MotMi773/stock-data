@@ -8,18 +8,19 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q pandas yfinance
+      - run: pip install -q pandas yfinance finance-datareader
       - run: python scripts/fundamentals.py
+      - run: python scripts/weights.py   # 17-indicator weights from a 3-year backtest
       - name: commit
         run: |
           git config user.name "stock-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/fundamentals.json
+          git add data/fundamentals.json data/weights.json
           git commit -m "fundamentals $(date -u +%F)" || echo "no changes"
           git pull --rebase -q && git push
