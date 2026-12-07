@@ -6,7 +6,7 @@ US,MSFT,Microsoft Corporation,4
 US,AMZN,"Amazon.com, Inc.",5
 US,TSM,Taiwan Semiconductor Manufacturing Company Limited,6
 US,SPCX,Space Exploration Technologies Corp.,7
-US,ANT,"Anthropic, PBC",8
+US,ANT,"Anthropic, PBC Class A Common Stock",8
 US,TSLA,"Tesla, Inc.",9
 US,META,"Meta Platforms, Inc.",10
 US,AVGO,Broadcom Inc.,11
@@ -99,103 +99,103 @@ US,TJX,"The TJX Companies, Inc.",97
 US,ACN,Accenture plc,98
 US,SMFG,"Sumitomo Mitsui Financial Group, Inc.",99
 US,HDB,HDFC Bank Limited,100
-KR,005930,삼성전자,1
-KR,000660,SK하이닉스,2
-KR,402340,SK스퀘어,3
-KR,373220,LG에너지솔루션,4
-KR,009150,삼성전기,5
-KR,207940,삼성바이오로직스,6
-KR,005380,현대차,7
-KR,032830,삼성생명,8
-KR,105560,KB금융,9
-KR,068270,셀트리온,10
-KR,028260,삼성물산,11
-KR,055550,신한지주,12
-KR,034730,SK,13
-KR,000270,기아,14
-KR,012450,한화에어로스페이스,15
-KR,006400,삼성SDI,16
-KR,086790,하나금융지주,17
-KR,034020,두산에너빌리티,18
-KR,012330,현대모비스,19
-KR,329180,HD현대중공업,20
-KR,035420,NAVER,21
-KR,000810,삼성화재,22
-KR,066570,LG전자,23
-KR,010120,LS ELECTRIC,24
-KR,316140,우리금융지주,25
-KR,011200,HMM,26
-KR,005490,POSCO홀딩스,27
-KR,298040,효성중공업,28
-KR,267260,HD현대일렉트릭,29
-KR,010130,고려아연,30
-KR,018260,삼성에스디에스,31
-KR,033780,KT&G,32
-KR,009540,HD한국조선해양,33
-KR,015760,한국전력,34
-KR,042700,한미반도체,35
-KR,096770,SK이노베이션,36
-KR,003670,포스코퓨처엠,37
-KR,051910,LG화학,38
-KR,086280,현대글로비스,39
-KR,017670,SK텔레콤,40
-KR,024110,기업은행,41
-KR,042660,한화오션,42
-KR,180640,한진칼,43
-KR,003550,LG,44
-KR,006800,미래에셋증권,45
-KR,010140,삼성중공업,46
-KR,035720,카카오,47
-KR,028050,삼성E&A,48
-KR,196170,알테오젠,49
-KR,272210,한화시스템,50
-KR,278470,에이피알,51
-KR,003490,대한항공,52
-KR,010950,S-Oil,53
-KR,030200,KT,54
-KR,323410,카카오뱅크,55
-KR,005830,DB손해보험,56
-KR,047810,한국항공우주,57
-KR,307950,현대오토에버,58
-KR,267250,HD현대,59
-KR,079550,LIG디펜스앤에어로스페이스,60
-KR,277810,레인보우로보틱스,61
-KR,247540,에코프로비엠,62
-KR,003230,삼양식품,63
-KR,086520,에코프로,64
-KR,000150,두산,65
-KR,0126Z0,삼성에피스홀딩스,66
-KR,047050,포스코인터내셔널,67
-KR,005940,NH투자증권,68
-KR,000720,현대건설,69
-KR,259960,크래프톤,70
-KR,071050,한국금융지주,71
-KR,443060,HD현대마린솔루션,72
-KR,064400,LG씨엔에스,73
-KR,090430,아모레퍼시픽,74
-KR,352820,하이브,75
-KR,064350,현대로템,76
-KR,000500,가온전선,77
-KR,078930,GS,78
-KR,011070,LG이노텍,79
-KR,036930,주성엔지니어링,80
-KR,326030,SK바이오팜,81
-KR,016360,삼성증권,82
-KR,021240,코웨이,83
-KR,161390,한국타이어앤테크놀로지,84
-KR,006260,LS,85
-KR,032640,LG유플러스,86
-KR,128940,한미약품,87
-KR,039490,키움증권,88
-KR,000100,유한양행,89
-KR,007660,이수페타시스,90
-KR,009830,한화솔루션,91
-KR,029780,삼성카드,92
-KR,047040,대우건설,93
-KR,088980,맥쿼리인프라,94
-KR,241560,두산밥캣,95
-KR,377300,카카오페이,96
-KR,271560,오리온,97
-KR,222800,심텍,98
-KR,000250,삼천당제약,99
-KR,175330,JB금융지주,100
+KR,005930,"Samsung Electronics Co., Ltd.",1
+KR,000660,SK hynix Inc.,2
+KR,402340,"SK Square Co., Ltd.",3
+KR,009150,"Samsung Electro-Mechanics Co., Ltd.",4
+KR,005380,Hyundai Motor Company,5
+KR,373220,"LG Energy Solution, Ltd.",6
+KR,207940,"Samsung Biologics Co.,Ltd.",7
+KR,105560,KB Financial Group Inc.,8
+KR,028260,Samsung C&T Corporation,9
+KR,068270,"Celltrion, Inc.",10
+KR,032830,"Samsung Life Insurance Co., Ltd.",11
+KR,055550,"Shinhan Financial Group Co., Ltd.",12
+KR,000270,Kia Corporation,13
+KR,012450,"Hanwha Aerospace Co., Ltd.",14
+KR,006400,"Samsung SDI Co., Ltd.",15
+KR,086790,Hana Financial Group Inc.,16
+KR,034730,SK Inc.,17
+KR,034020,"Doosan Enerbility Co., Ltd.",18
+KR,012330,"Hyundai Mobis Co.,Ltd",19
+KR,066570,LG Electronics Inc.,20
+KR,329180,"HD Hyundai Heavy Industries Co., Ltd.",21
+KR,035420,NAVER Corporation,22
+KR,000810,"Samsung Fire & Marine Insurance Co., Ltd.",23
+KR,010120,"LS ELECTRIC Co., Ltd.",24
+KR,316140,Woori Financial Group Inc.,25
+KR,011200,"HMM Co.,Ltd",26
+KR,010130,"Korea Zinc Company, Ltd.",27
+KR,298040,Hyosung Heavy Industries Corporation,28
+KR,018260,"Samsung SDS Co., Ltd.",29
+KR,138040,Meritz Financial Group Inc.,30
+KR,005490,POSCO Holdings Inc.,31
+KR,267260,"HD Hyundai Electric Co., Ltd.",32
+KR,009540,"HD Korea Shipbuilding & Offshore Engineering Co., Ltd.",33
+KR,051910,"LG Chem, Ltd.",34
+KR,033780,KT&G Corporation,35
+KR,015760,Korea Electric Power Corporation,36
+KR,096770,"SK Innovation Co., Ltd.",37
+KR,042700,"HANMI Semiconductor Co., Ltd.",38
+KR,003550,LG Corp.,39
+KR,017670,"SK Telecom Co., Ltd.",40
+KR,086280,"Hyundai Glovis Co., Ltd.",41
+KR,003670,"Posco Future M Co., Ltd.",42
+KR,042660,"Hanwha Ocean Co., Ltd.",43
+KR,024110,Industrial Bank of Korea,44
+KR,006800,"Mirae Asset Securities Co., Ltd.",45
+KR,180640,Hanjin Kal,46
+KR,035720,Kakao Corp.,47
+KR,028050,"Samsung E&A Co., Ltd.",48
+KR,010140,"Samsung Heavy Industries Co., Ltd.",49
+KR,196170,ALTEOGEN Inc.,50
+KR,272210,"Hanwha Systems Co., Ltd.",51
+KR,003490,"Korean Airlines Co.,Ltd.",52
+KR,010950,S-Oil Corporation,53
+KR,278470,"APR Co., Ltd.",54
+KR,323410,KakaoBank Corp.,55
+KR,000150,Doosan Corporation,56
+KR,030200,KT Corporation,57
+KR,047810,"Korea Aerospace Industries, Ltd.",58
+KR,307950,Hyundai Autoever Corporation,59
+KR,005830,"DB Insurance Co., Ltd.",60
+KR,277810,"Rainbow Robotics Co.,Ltd.",61
+KR,090430,Amorepacific Corporation,62
+KR,267250,"HD Hyundai Co., Ltd.",63
+KR,079550,"LIG Defense&Aerospace Co., Ltd.",64
+KR,005940,"NH Investment & Securities Co., Ltd.",65
+KR,003230,"Samyang Foods Co., Ltd.",66
+KR,086520,"Ecopro Co., Ltd.",67
+KR,247540,"EcoPro BM Co., Ltd.",68
+KR,071050,"Korea Investment Holdings Co., Ltd.",69
+KR,000720,"Hyundai Engineering & Construction Co.,Ltd.",70
+KR,047050,Posco International Corporation,71
+KR,443060,"HD Hyundai Marine Solution CO.,LTD.",72
+KR,064400,"LG CNS Co., Ltd.",73
+KR,078930,GS Holdings Corp.,74
+KR,259960,"KRAFTON, Inc.",75
+KR,064350,Hyundai Rotem Company,76
+KR,000500,"GAON CABLE Co., Ltd.",77
+KR,352820,"HYBE Co., Ltd.",78
+KR,011070,"LG Innotek Co., Ltd.",79
+KR,016360,"Samsung Securities Co.,Ltd.",80
+KR,326030,"SK Biopharmaceuticals Co., Ltd.",81
+KR,021240,"COWAY Co., Ltd.",82
+KR,161390,"Hankook Tire & Technology Co., Ltd.",83
+KR,036930,"JUSUNG ENGINEERING Co.,Ltd.",84
+KR,032640,LG Uplus Corp.,85
+KR,006260,LS Corp.,86
+KR,039490,"Kiwoom Securities Co., Ltd.",87
+KR,128940,"Hanmi Pharm. Co., Ltd.",88
+KR,000880,Hanwha Corporation,89
+KR,000100,Yuhan Corporation,90
+KR,007660,"ISU Petasys Co., Ltd.",91
+KR,009830,Hanwha Solutions Corporation,92
+KR,047040,"Daewoo Engineering & Construction Co., Ltd.",93
+KR,377300,Kakao Pay Corp.,94
+KR,001040,CJ Corporation,95
+KR,241560,Doosan Bobcat Inc.,96
+KR,029780,"Samsung Card Co., Ltd.",97
+KR,271560,ORION Corp.,98
+KR,000250,"Sam Chun Dang Pharm. Co., Ltd",99
+KR,175330,"JB Financial Group Co., Ltd.",100
