@@ -1,10 +1,7 @@
 {
- "run_at": "2026-12-07T02:52:54.835307Z",
- "errors": [
-  "kr listing fdr: market cap missing (0 rows)",
-  "kr listing pykrx: \"None of [Index(['종가', '시가총액', '거래량', '거래대금'], dtype='object')] are in the [columns]\""
- ],
- "kr_universe_source": "yfinance",
+ "run_at": "2026-12-08T07:16:49.978278Z",
+ "errors": [],
+ "kr_universe_source": "fdr",
  "fetched": 219,
  "missing": [
   "ANT"
