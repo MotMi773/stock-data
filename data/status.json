@@ -1,10 +1,11 @@
 {
- "run_at": "2026-12-10T09:57:07.896821Z",
+ "run_at": "2026-12-11T11:08:19.884706Z",
  "errors": [],
  "kr_universe_source": "fdr",
- "fetched": 219,
+ "fetched": 218,
  "missing": [
-  "ANT"
+  "ANT",
+  "IBM"
  ],
  "alt_missing": []
 }
