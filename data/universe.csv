@@ -5,10 +5,10 @@ US,MSFT,Microsoft Corporation,3
 US,NVDA,NVIDIA Corporation,4
 US,AMZN,"Amazon.com, Inc.",5
 US,SPCX,Space Exploration Technologies Corp.,6
-US,TSM,Taiwan Semiconductor Manufacturing Company Limited,7
-US,META,"Meta Platforms, Inc.",8
-US,ANT,"Anthropic, PBC Class A Common Stock",9
-US,AVGO,Broadcom Inc.,10
+US,META,"Meta Platforms, Inc.",7
+US,TSM,Taiwan Semiconductor Manufacturing Company Limited,8
+US,AVGO,Broadcom Inc.,9
+US,ANT,"Anthropic, PBC",10
 US,TSLA,"Tesla, Inc.",11
 US,LLY,Eli Lilly and Company,12
 US,WMT,Walmart Inc.,13
@@ -25,9 +25,9 @@ US,ASML,ASML Holding N.V.,23
 US,COST,Costco Wholesale Corporation,24
 US,CSCO,"Cisco Systems, Inc.",25
 US,PLTR,Palantir Technologies Inc.,26
-US,CVX,Chevron Corporation,27
-US,KO,The Coca-Cola Company,28
-US,PG,The Procter & Gamble Company,29
+US,KO,The Coca-Cola Company,27
+US,PG,The Procter & Gamble Company,28
+US,CVX,Chevron Corporation,29
 US,PANW,"Palo Alto Networks, Inc.",30
 US,GE,GE Aerospace,31
 US,HD,"The Home Depot, Inc.",32
@@ -35,70 +35,70 @@ US,MRK,"Merck & Co., Inc.",33
 US,BAC,Bank of America Corporation,34
 US,UNH,UnitedHealth Group Incorporated,35
 US,ORCL,Oracle Corporation,36
-US,NVS,Novartis AG,37
-US,AZN,AstraZeneca PLC,38
-US,PM,Philip Morris International Inc.,39
-US,INTC,Intel Corporation,40
+US,INTC,Intel Corporation,37
+US,NVS,Novartis AG,38
+US,AZN,AstraZeneca PLC,39
+US,PM,Philip Morris International Inc.,40
 US,RTX,RTX Corporation,41
-US,SHEL,Shell plc,42
-US,HSBC,HSBC Holdings plc,43
-US,IBM,International Business Machines Corporation,44
+US,HSBC,HSBC Holdings plc,42
+US,IBM,International Business Machines Corporation,43
+US,SHEL,Shell plc,44
 US,AMGN,Amgen Inc.,45
-US,MS,Morgan Stanley,46
-US,TMO,Thermo Fisher Scientific Inc.,47
-US,RY,Royal Bank of Canada,48
-US,TXN,Texas Instruments Incorporated,49
-US,NFLX,"Netflix, Inc.",50
-US,CAT,Caterpillar Inc.,51
+US,NFLX,"Netflix, Inc.",46
+US,MS,Morgan Stanley,47
+US,TXN,Texas Instruments Incorporated,48
+US,RY,Royal Bank of Canada,49
+US,TMO,Thermo Fisher Scientific Inc.,50
+US,AMAT,"Applied Materials, Inc.",51
 US,TM,Toyota Motor Corporation,52
-US,CRWD,"CrowdStrike Holdings, Inc.",53
-US,DELL,Dell Technologies Inc.,54
-US,ANET,"Arista Networks, Inc.",55
-US,AMAT,"Applied Materials, Inc.",56
-US,LIN,Linde plc,57
-US,WFC,Wells Fargo & Company,58
-US,SAP,SAP SE,59
-US,GS,"The Goldman Sachs Group, Inc.",60
+US,CAT,Caterpillar Inc.,53
+US,ANET,"Arista Networks, Inc.",54
+US,CRWD,"CrowdStrike Holdings, Inc.",55
+US,LIN,Linde plc,56
+US,GS,"The Goldman Sachs Group, Inc.",57
+US,LRCX,Lam Research Corporation,58
+US,WFC,Wells Fargo & Company,59
+US,SAP,SAP SE,60
 US,DIS,The Walt Disney Company,61
-US,LRCX,Lam Research Corporation,62
+US,BABA,Alibaba Group Holding Limited,62
 US,MUFG,"Mitsubishi UFJ Financial Group, Inc.",63
-US,BABA,Alibaba Group Holding Limited,64
+US,SHOP,Shopify Inc.,64
 US,GILD,"Gilead Sciences, Inc.",65
 US,AXP,American Express Company,66
 US,MCD,McDonald's Corporation,67
 US,VZ,Verizon Communications Inc.,68
-US,SHOP,Shopify Inc.,69
-US,BHP,BHP Group Limited,70
-US,TTE,TotalEnergies SE,71
+US,BHP,BHP Group Limited,69
+US,DELL,Dell Technologies Inc.,70
+US,KLAC,KLA Corporation,71
 US,WELL,Welltower Inc.,72
-US,GEV,GE Vernova Inc.,73
+US,APH,Amphenol Corporation,73
 US,PEP,"PepsiCo, Inc.",74
-US,APH,Amphenol Corporation,75
-US,C,Citigroup Inc.,76
-US,TD,The Toronto-Dominion Bank,77
-US,ABT,Abbott Laboratories,78
-US,NVO,Novo Nordisk A/S,79
-US,KLAC,KLA Corporation,80
-US,NEE,"NextEra Energy, Inc.",81
+US,GEV,GE Vernova Inc.,75
+US,ABT,Abbott Laboratories,76
+US,NVO,Novo Nordisk A/S,77
+US,TTE,TotalEnergies SE,78
+US,C,Citigroup Inc.,79
+US,TD,The Toronto-Dominion Bank,80
+US,UNP,Union Pacific Corporation,81
 US,DE,Deere & Company,82
-US,TMUS,"T-Mobile US, Inc.",83
-US,UNP,Union Pacific Corporation,84
-US,BLK,"BlackRock, Inc.",85
-US,ARM,Arm Holdings plc,86
+US,ARM,Arm Holdings plc,83
+US,BLK,"BlackRock, Inc.",84
+US,NEE,"NextEra Energy, Inc.",85
+US,TMUS,"T-Mobile US, Inc.",86
 US,QCOM,QUALCOMM Incorporated,87
-US,SAN,"Banco Santander, S.A.",88
-US,PFE,Pfizer Inc.,89
-US,COP,ConocoPhillips,90
-US,SCHW,The Charles Schwab Corporation,91
-US,ADI,"Analog Devices, Inc.",92
-US,DHR,Danaher Corporation,93
-US,BUD,Anheuser-Busch InBev SA/NV,94
-US,T,AT&T Inc.,95
-US,SONY,Sony Group Corporation,96
+US,ADI,"Analog Devices, Inc.",88
+US,SAN,"Banco Santander, S.A.",89
+US,PFE,Pfizer Inc.,90
+US,DHR,Danaher Corporation,91
+US,SCHW,The Charles Schwab Corporation,92
+US,COP,ConocoPhillips,93
+US,T,AT&T Inc.,94
+US,BUD,Anheuser-Busch InBev SA/NV,95
+US,APP,AppLovin Corporation,96
 US,TJX,"The TJX Companies, Inc.",97
-US,APP,AppLovin Corporation,98
-US,LMT,Lockheed Martin Corporation,99
-US,HDB,HDFC Bank Limited,100
+US,SONY,Sony Group Corporation,98
+US,HDB,HDFC Bank Limited,99
+US,UL,Unilever PLC,100
 KR,005930,삼성전자,1
 KR,000660,SK하이닉스,2
 KR,402340,SK스퀘어,3
