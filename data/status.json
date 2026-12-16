@@ -1,10 +1,12 @@
 {
- "run_at": "2026-12-15T15:41:41.355216Z",
- "errors": [],
+ "run_at": "2026-12-16T09:37:35.715055Z",
+ "errors": [
+  "us screener: HTTP Error 401: "
+ ],
  "kr_universe_source": "fdr",
- "fetched": 219,
+ "fetched": 217,
  "missing": [
-  "ANT"
+  "MMC"
  ],
  "alt_missing": []
 }
