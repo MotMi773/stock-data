@@ -1,12 +1,13 @@
 {
- "run_at": "2026-12-16T09:37:35.715055Z",
+ "run_at": "2026-12-17T01:54:52.490920Z",
  "errors": [
-  "us screener: HTTP Error 401: "
+  "kr listing fdr: market cap missing (0 rows)",
+  "kr listing pykrx: \"None of [Index(['종가', '시가총액', '거래량', '거래대금'], dtype='object')] are in the [columns]\""
  ],
- "kr_universe_source": "fdr",
- "fetched": 217,
+ "kr_universe_source": "yfinance",
+ "fetched": 219,
  "missing": [
-  "MMC"
+  "ANT"
  ],
  "alt_missing": []
 }
