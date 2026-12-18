@@ -1,104 +1,104 @@
 market,symbol,name,rank
 US,AAPL,Apple Inc.,1
 US,GOOGL,Alphabet Inc.,2
-US,MSFT,Microsoft Corporation,3
-US,NVDA,NVIDIA Corporation,4
+US,NVDA,NVIDIA Corporation,3
+US,MSFT,Microsoft Corporation,4
 US,AMZN,"Amazon.com, Inc.",5
 US,SPCX,Space Exploration Technologies Corp.,6
-US,ANT,"Anthropic, PBC",7
-US,META,"Meta Platforms, Inc.",8
-US,TSM,Taiwan Semiconductor Manufacturing Company Limited,9
-US,AVGO,Broadcom Inc.,10
+US,AVGO,Broadcom Inc.,7
+US,TSM,Taiwan Semiconductor Manufacturing Company Limited,8
+US,ANT,"Anthropic, PBC Class A Common Stock",9
+US,META,"Meta Platforms, Inc.",10
 US,TSLA,"Tesla, Inc.",11
 US,LLY,Eli Lilly and Company,12
-US,WMT,Walmart Inc.,13
-US,MU,"Micron Technology, Inc.",14
-US,SKHY,SK hynix Inc.,15
-US,V,Visa Inc.,16
+US,MU,"Micron Technology, Inc.",13
+US,SKHY,SK hynix Inc.,14
+US,WMT,Walmart Inc.,15
+US,AMD,"Advanced Micro Devices, Inc.",16
 US,JPM,JPMorgan Chase & Co.,17
-US,AMD,"Advanced Micro Devices, Inc.",18
-US,JNJ,Johnson & Johnson,19
-US,XOM,ExxonMobil Holdings Corporation,20
+US,V,Visa Inc.,18
+US,XOM,ExxonMobil Holdings Corporation,19
+US,JNJ,Johnson & Johnson,20
 US,MA,Mastercard Incorporated,21
 US,ASML,ASML Holding N.V.,22
 US,ABBV,AbbVie Inc.,23
 US,CSCO,"Cisco Systems, Inc.",24
-US,COST,Costco Wholesale Corporation,25
-US,PLTR,Palantir Technologies Inc.,26
+US,PLTR,Palantir Technologies Inc.,25
+US,COST,Costco Wholesale Corporation,26
 US,KO,The Coca-Cola Company,27
 US,PG,The Procter & Gamble Company,28
 US,CVX,Chevron Corporation,29
 US,PANW,"Palo Alto Networks, Inc.",30
 US,ORCL,Oracle Corporation,31
-US,MRK,"Merck & Co., Inc.",32
-US,GE,GE Aerospace,33
+US,GE,GE Aerospace,32
+US,MRK,"Merck & Co., Inc.",33
 US,HD,"The Home Depot, Inc.",34
 US,BAC,Bank of America Corporation,35
 US,UNH,UnitedHealth Group Incorporated,36
 US,INTC,Intel Corporation,37
 US,NVS,Novartis AG,38
 US,PM,Philip Morris International Inc.,39
-US,AZN,AstraZeneca PLC,40
-US,RTX,RTX Corporation,41
-US,TMO,Thermo Fisher Scientific Inc.,42
-US,ANET,"Arista Networks, Inc.",43
-US,HSBC,HSBC Holdings plc,44
-US,IBM,International Business Machines Corporation,45
-US,AMGN,Amgen Inc.,46
-US,MS,Morgan Stanley,47
-US,SHEL,Shell plc,48
-US,TXN,Texas Instruments Incorporated,49
-US,CAT,Caterpillar Inc.,50
-US,NFLX,"Netflix, Inc.",51
-US,RY,Royal Bank of Canada,52
+US,ANET,"Arista Networks, Inc.",40
+US,AZN,AstraZeneca PLC,41
+US,TXN,Texas Instruments Incorporated,42
+US,RTX,RTX Corporation,43
+US,TMO,Thermo Fisher Scientific Inc.,44
+US,MS,Morgan Stanley,45
+US,CAT,Caterpillar Inc.,46
+US,SHEL,Shell plc,47
+US,HSBC,HSBC Holdings plc,48
+US,AMAT,"Applied Materials, Inc.",49
+US,IBM,International Business Machines Corporation,50
+US,AMGN,Amgen Inc.,51
+US,LRCX,Lam Research Corporation,52
 US,CRWD,"CrowdStrike Holdings, Inc.",53
-US,AMAT,"Applied Materials, Inc.",54
-US,TM,Toyota Motor Corporation,55
-US,LRCX,Lam Research Corporation,56
+US,NFLX,"Netflix, Inc.",54
+US,RY,Royal Bank of Canada,55
+US,TM,Toyota Motor Corporation,56
 US,GS,"The Goldman Sachs Group, Inc.",57
-US,LIN,Linde plc,58
+US,WFC,Wells Fargo & Company,58
 US,SAP,SAP SE,59
-US,WFC,Wells Fargo & Company,60
-US,SHOP,Shopify Inc.,61
+US,LIN,Linde plc,60
+US,DELL,Dell Technologies Inc.,61
 US,DIS,The Walt Disney Company,62
-US,BABA,Alibaba Group Holding Limited,63
-US,MUFG,"Mitsubishi UFJ Financial Group, Inc.",64
-US,GEV,GE Vernova Inc.,65
-US,DELL,Dell Technologies Inc.,66
-US,VZ,Verizon Communications Inc.,67
-US,MCD,McDonald's Corporation,68
+US,SHOP,Shopify Inc.,63
+US,GEV,GE Vernova Inc.,64
+US,MUFG,"Mitsubishi UFJ Financial Group, Inc.",65
+US,BABA,Alibaba Group Holding Limited,66
+US,ARM,Arm Holdings plc,67
+US,VZ,Verizon Communications Inc.,68
 US,AXP,American Express Company,69
-US,GILD,"Gilead Sciences, Inc.",70
-US,WELL,Welltower Inc.,71
-US,PEP,"PepsiCo, Inc.",72
-US,KLAC,KLA Corporation,73
-US,ARM,Arm Holdings plc,74
-US,APH,Amphenol Corporation,75
-US,ABT,Abbott Laboratories,76
-US,BHP,BHP Group Limited,77
-US,C,Citigroup Inc.,78
-US,NVO,Novo Nordisk A/S,79
-US,TTE,TotalEnergies SE,80
-US,TD,The Toronto-Dominion Bank,81
-US,QCOM,QUALCOMM Incorporated,82
-US,NEE,"NextEra Energy, Inc.",83
-US,BLK,"BlackRock, Inc.",84
-US,UNP,Union Pacific Corporation,85
-US,ADI,"Analog Devices, Inc.",86
-US,TMUS,"T-Mobile US, Inc.",87
+US,MCD,McDonald's Corporation,70
+US,KLAC,KLA Corporation,71
+US,GILD,"Gilead Sciences, Inc.",72
+US,APH,Amphenol Corporation,73
+US,BHP,BHP Group Limited,74
+US,WELL,Welltower Inc.,75
+US,PEP,"PepsiCo, Inc.",76
+US,QCOM,QUALCOMM Incorporated,77
+US,ABT,Abbott Laboratories,78
+US,C,Citigroup Inc.,79
+US,NVO,Novo Nordisk A/S,80
+US,TTE,TotalEnergies SE,81
+US,ADI,"Analog Devices, Inc.",82
+US,TD,The Toronto-Dominion Bank,83
+US,NEE,"NextEra Energy, Inc.",84
+US,BLK,"BlackRock, Inc.",85
+US,TMUS,"T-Mobile US, Inc.",86
+US,UNP,Union Pacific Corporation,87
 US,DE,Deere & Company,88
 US,DHR,Danaher Corporation,89
-US,SCHW,The Charles Schwab Corporation,90
-US,SAN,"Banco Santander, S.A.",91
-US,TJX,"The TJX Companies, Inc.",92
+US,MRVL,"Marvell Technology, Inc.",90
+US,SCHW,The Charles Schwab Corporation,91
+US,SAN,"Banco Santander, S.A.",92
 US,T,AT&T Inc.,93
-US,APP,AppLovin Corporation,94
-US,BUD,Anheuser-Busch InBev SA/NV,95
-US,HDB,HDFC Bank Limited,96
-US,COP,ConocoPhillips,97
-US,PFE,Pfizer Inc.,98
-US,SONY,Sony Group Corporation,99
-US,MRVL,"Marvell Technology, Inc.",100
+US,TJX,"The TJX Companies, Inc.",94
+US,COP,ConocoPhillips,95
+US,APP,AppLovin Corporation,96
+US,PFE,Pfizer Inc.,97
+US,HDB,HDFC Bank Limited,98
+US,BUD,Anheuser-Busch InBev SA/NV,99
+US,SONY,Sony Group Corporation,100
 KR,005930,"Samsung Electronics Co., Ltd.",1
 KR,000660,SK hynix Inc.,2
 KR,402340,"SK Square Co., Ltd.",3
@@ -111,12 +111,12 @@ KR,028260,Samsung C&T Corporation,9
 KR,105560,KB Financial Group Inc.,10
 KR,032830,"Samsung Life Insurance Co., Ltd.",11
 KR,055550,"Shinhan Financial Group Co., Ltd.",12
-KR,006400,"Samsung SDI Co., Ltd.",13
-KR,000270,Kia Corporation,14
+KR,000270,Kia Corporation,13
+KR,006400,"Samsung SDI Co., Ltd.",14
 KR,012330,"Hyundai Mobis Co.,Ltd",15
 KR,012450,"Hanwha Aerospace Co., Ltd.",16
-KR,034730,SK Inc.,17
-KR,034020,"Doosan Enerbility Co., Ltd.",18
+KR,034020,"Doosan Enerbility Co., Ltd.",17
+KR,034730,SK Inc.,18
 KR,066570,LG Electronics Inc.,19
 KR,086790,Hana Financial Group Inc.,20
 KR,329180,"HD Hyundai Heavy Industries Co., Ltd.",21
@@ -124,21 +124,21 @@ KR,000810,"Samsung Fire & Marine Insurance Co., Ltd.",22
 KR,035420,NAVER Corporation,23
 KR,010120,"LS ELECTRIC Co., Ltd.",24
 KR,018260,"Samsung SDS Co., Ltd.",25
-KR,011200,"HMM Co.,Ltd",26
-KR,316140,Woori Financial Group Inc.,27
-KR,051910,"LG Chem, Ltd.",28
+KR,316140,Woori Financial Group Inc.,26
+KR,011200,"HMM Co.,Ltd",27
+KR,005490,POSCO Holdings Inc.,28
 KR,298040,Hyosung Heavy Industries Corporation,29
-KR,005490,POSCO Holdings Inc.,30
-KR,267260,"HD Hyundai Electric Co., Ltd.",31
-KR,010130,"Korea Zinc Company, Ltd.",32
+KR,051910,"LG Chem, Ltd.",30
+KR,010130,"Korea Zinc Company, Ltd.",31
+KR,267260,"HD Hyundai Electric Co., Ltd.",32
 KR,138040,Meritz Financial Group Inc.,33
-KR,015760,Korea Electric Power Corporation,34
-KR,009540,"HD Korea Shipbuilding & Offshore Engineering Co., Ltd.",35
+KR,009540,"HD Korea Shipbuilding & Offshore Engineering Co., Ltd.",34
+KR,015760,Korea Electric Power Corporation,35
 KR,042700,"HANMI Semiconductor Co., Ltd.",36
-KR,003670,"Posco Future M Co., Ltd.",37
-KR,033780,KT&G Corporation,38
-KR,086280,"Hyundai Glovis Co., Ltd.",39
-KR,042660,"Hanwha Ocean Co., Ltd.",40
+KR,086280,"Hyundai Glovis Co., Ltd.",37
+KR,042660,"Hanwha Ocean Co., Ltd.",38
+KR,003670,"Posco Future M Co., Ltd.",39
+KR,033780,KT&G Corporation,40
 KR,003550,LG Corp.,41
 KR,096770,"SK Innovation Co., Ltd.",42
 KR,017670,"SK Telecom Co., Ltd.",43
@@ -147,55 +147,55 @@ KR,024110,Industrial Bank of Korea,45
 KR,028050,"Samsung E&A Co., Ltd.",46
 KR,010140,"Samsung Heavy Industries Co., Ltd.",47
 KR,035720,Kakao Corp.,48
-KR,272210,"Hanwha Systems Co., Ltd.",49
-KR,196170,ALTEOGEN Inc.,50
+KR,196170,ALTEOGEN Inc.,49
+KR,272210,"Hanwha Systems Co., Ltd.",50
 KR,307950,Hyundai Autoever Corporation,51
 KR,180640,Hanjin Kal,52
-KR,278470,"APR Co., Ltd.",53
-KR,003490,"Korean Airlines Co.,Ltd.",54
-KR,030200,KT Corporation,55
-KR,277810,"Rainbow Robotics Co.,Ltd.",56
+KR,000150,Doosan Corporation,53
+KR,010950,S-Oil Corporation,54
+KR,003490,"Korean Airlines Co.,Ltd.",55
+KR,278470,"APR Co., Ltd.",56
 KR,247540,"EcoPro BM Co., Ltd.",57
-KR,267250,"HD Hyundai Co., Ltd.",58
-KR,000150,Doosan Corporation,59
-KR,010950,S-Oil Corporation,60
+KR,030200,KT Corporation,58
+KR,277810,"Rainbow Robotics Co.,Ltd.",59
+KR,267250,"HD Hyundai Co., Ltd.",60
 KR,323410,KakaoBank Corp.,61
 KR,005830,"DB Insurance Co., Ltd.",62
 KR,086520,"Ecopro Co., Ltd.",63
-KR,090430,Amorepacific Corporation,64
-KR,047810,"Korea Aerospace Industries, Ltd.",65
+KR,047810,"Korea Aerospace Industries, Ltd.",64
+KR,090430,Amorepacific Corporation,65
 KR,064400,"LG CNS Co., Ltd.",66
 KR,005940,"NH Investment & Securities Co., Ltd.",67
-KR,443060,"HD Hyundai Marine Solution CO.,LTD.",68
-KR,003230,"Samyang Foods Co., Ltd.",69
-KR,259960,"KRAFTON, Inc.",70
-KR,079550,"LIG Defense&Aerospace Co., Ltd.",71
-KR,000720,"Hyundai Engineering & Construction Co.,Ltd.",72
+KR,000720,"Hyundai Engineering & Construction Co.,Ltd.",68
+KR,443060,"HD Hyundai Marine Solution CO.,LTD.",69
+KR,079550,"LIG Defense&Aerospace Co., Ltd.",70
+KR,259960,"KRAFTON, Inc.",71
+KR,003230,"Samyang Foods Co., Ltd.",72
 KR,047050,Posco International Corporation,73
 KR,071050,"Korea Investment Holdings Co., Ltd.",74
 KR,161390,"Hankook Tire & Technology Co., Ltd.",75
 KR,011070,"LG Innotek Co., Ltd.",76
-KR,352820,"HYBE Co., Ltd.",77
-KR,064350,Hyundai Rotem Company,78
+KR,064350,Hyundai Rotem Company,77
+KR,352820,"HYBE Co., Ltd.",78
 KR,000500,"GAON CABLE Co., Ltd.",79
 KR,036930,"JUSUNG ENGINEERING Co.,Ltd.",80
-KR,078930,GS Holdings Corp.,81
+KR,016360,"Samsung Securities Co.,Ltd.",81
 KR,021240,"COWAY Co., Ltd.",82
-KR,016360,"Samsung Securities Co.,Ltd.",83
-KR,326030,"SK Biopharmaceuticals Co., Ltd.",84
-KR,006260,LS Corp.,85
+KR,326030,"SK Biopharmaceuticals Co., Ltd.",83
+KR,078930,GS Holdings Corp.,84
+KR,039490,"Kiwoom Securities Co., Ltd.",85
 KR,032640,LG Uplus Corp.,86
 KR,000880,Hanwha Corporation,87
-KR,039490,"Kiwoom Securities Co., Ltd.",88
+KR,006260,LS Corp.,88
 KR,128940,"Hanmi Pharm. Co., Ltd.",89
 KR,007660,"ISU Petasys Co., Ltd.",90
 KR,000100,Yuhan Corporation,91
 KR,009830,Hanwha Solutions Corporation,92
 KR,000250,"Sam Chun Dang Pharm. Co., Ltd",93
-KR,271560,ORION Corp.,94
-KR,047040,"Daewoo Engineering & Construction Co., Ltd.",95
-KR,377300,Kakao Pay Corp.,96
-KR,241560,Doosan Bobcat Inc.,97
-KR,029780,"Samsung Card Co., Ltd.",98
+KR,047040,"Daewoo Engineering & Construction Co., Ltd.",94
+KR,377300,Kakao Pay Corp.,95
+KR,271560,ORION Corp.,96
+KR,029780,"Samsung Card Co., Ltd.",97
+KR,241560,Doosan Bobcat Inc.,98
 KR,353200,"DAEDUCK ELECTRONICS Co., Ltd.",99
-KR,008930,"Hanmi Science Co., Ltd.",100
+KR,062040,"Sanil Electric Co., Ltd.",100

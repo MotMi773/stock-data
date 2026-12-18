@@ -1,7 +1,7 @@
 {
- "run_at": "2026-12-17T01:54:52.490920Z",
+ "run_at": "2026-12-18T00:58:59.071526Z",
  "errors": [
-  "kr listing fdr: market cap missing (0 rows)",
+  "kr listing fdr: Failed to load data from http://data.krx.co.kr/comm/bldAttendant/executeForResourceBundle.cmd?baseName=krx.mdc.i18n.component&key=B128.bld",
   "kr listing pykrx: \"None of [Index(['종가', '시가총액', '거래량', '거래대금'], dtype='object')] are in the [columns]\""
  ],
  "kr_universe_source": "yfinance",
