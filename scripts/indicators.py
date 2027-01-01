@@ -12,21 +12,25 @@ def load(path):
     df = df.rename(columns=str.lower).sort_values('timestamp').reset_index(drop=True)
     return df
 
-def analyze(df):
+def analyze(df, cfg=None):
+    """cfg (long horizons on weekly/monthly bars): ma=(short, mid, long) windows, dow=bars per Dow half,
+    span=bars for the Elliott range, obv=bars for the OBV/price change, u=bar unit label. Default = daily 6-month view."""
+    cfg = cfg or {}
+    m1, m2, m3 = cfg.get('ma', (20, 50, 100)); dw = cfg.get('dow', 20); ob = cfg.get('obv', 20); u = cfg.get('u', '일')
     c, h, l, v = df['close'], df['high'], df['low'], df['volume']
     last = c.iloc[-1]; out = {}
     # Dow theory: swing highs/lows over two 20-day windows
-    a, b = df.iloc[-40:-20], df.iloc[-20:]
+    a, b = df.iloc[-2 * dw:-dw], df.iloc[-dw:]
     hh, hl = b['high'].max() > a['high'].max(), b['low'].min() > a['low'].min()
     sig = '긍정' if hh and hl else '부정' if (not hh and not hl) else '중립'
-    out['다우 이론'] = (sig, f"최근 20일 고점 {b['high'].max():.2f}/저점 {b['low'].min():.2f} vs 직전 20일 {a['high'].max():.2f}/{a['low'].min():.2f}")
+    out['다우 이론'] = (sig, f"최근 {dw}{u} 고점 {b['high'].max():.2f}/저점 {b['low'].min():.2f} vs 직전 {dw}{u} {a['high'].max():.2f}/{a['low'].min():.2f}")
     # Moving averages (20/50, plus 100 if available)
-    ma20, ma50 = c.rolling(20).mean().iloc[-1], c.rolling(50).mean().iloc[-1]
-    ma100 = c.rolling(100).mean().iloc[-1] if len(c) >= 100 else None
+    ma20, ma50 = c.rolling(m1).mean().iloc[-1], c.rolling(m2).mean().iloc[-1]
+    ma100 = c.rolling(m3).mean().iloc[-1] if len(c) >= m3 else None
     above = sum(last > m for m in [ma20, ma50] + ([ma100] if ma100 else []))
     n = 3 if ma100 else 2
     sig = '긍정' if above == n and ma20 > ma50 else '부정' if above == 0 and ma20 < ma50 else '중립'
-    out['이동평균'] = (sig, f"종가 {last:.2f}, 20일선 {ma20:.2f}, 50일선 {ma50:.2f}" + (f", 100일선 {ma100:.2f}" if ma100 else ""))
+    out['이동평균'] = (sig, f"종가 {last:.2f}, {m1}{u}선 {ma20:.2f}, {m2}{u}선 {ma50:.2f}" + (f", {m3}{u}선 {ma100:.2f}" if ma100 else ""))
     # RSI 14 (Wilder)
     d = c.diff(); up = d.clip(lower=0).ewm(alpha=1/14, adjust=False).mean(); dn = (-d.clip(upper=0)).ewm(alpha=1/14, adjust=False).mean()
     rsi = (100 - 100 / (1 + up / dn)).iloc[-1]
@@ -51,15 +55,16 @@ def analyze(df):
     sig = '긍정' if last > top and tenkan.iloc[-1] > kijun.iloc[-1] else '부정' if last < bot and tenkan.iloc[-1] < kijun.iloc[-1] else '중립'
     out['일목균형표'] = (sig, f"{pos}(구름 {bot:.2f}~{top:.2f}), 전환선 {tenkan.iloc[-1]:.2f} vs 기준선 {kijun.iloc[-1]:.2f}")
     # Elliott (heuristic): position within the 100-day range and leg count of 10% swings
-    lo_i, hi_i = c.idxmin(), c.idxmax(); rng = (last - c.min()) / (c.max() - c.min())
+    e = c.iloc[-cfg['span']:] if cfg.get('span') else c
+    lo_i, hi_i = e.idxmin(), e.idxmax(); rng = (last - e.min()) / (e.max() - e.min())
     if hi_i < lo_i:
-        sig, note = ('중립' if rng > 0.2 else '부정'), f"100일 고점({c.max():.2f}) 이후 하락 국면, 저점 대비 위치 {rng:.0%}. 조정(ABC) 진행 중으로 가정"
+        sig, note = ('중립' if rng > 0.2 else '부정'), f"{'100일' if not cfg else '기간'} 고점({e.max():.2f}) 이후 하락 국면, 저점 대비 위치 {rng:.0%}. 조정(ABC) 진행 중으로 가정"
     else:
-        sig, note = ('긍정' if rng > 0.6 else '중립'), f"100일 저점({c.min():.2f}) 이후 상승 국면, 범위 내 위치 {rng:.0%}. 상승 파동 진행으로 가정"
+        sig, note = ('긍정' if rng > 0.6 else '중립'), f"{'100일' if not cfg else '기간'} 저점({e.min():.2f}) 이후 상승 국면, 범위 내 위치 {rng:.0%}. 상승 파동 진행으로 가정"
     out['엘리어트'] = (sig, note + " (주관성 큼)")
     # Wyckoff / volume: OBV trend vs price trend over 20 days, and volume surge
     obv = (v * c.diff().apply(lambda x: 1 if x > 0 else -1 if x < 0 else 0)).cumsum()
-    obv_ch, px_ch = obv.iloc[-1] - obv.iloc[-21], c.iloc[-1] / c.iloc[-21] - 1
+    obv_ch, px_ch = obv.iloc[-1] - obv.iloc[-ob - 1], c.iloc[-1] / c.iloc[-ob - 1] - 1
     vr = v.iloc[-5:].mean() / v.iloc[-50:].mean()
     if px_ch < 0 and obv_ch > 0:
         sig, ph = '긍정', '가격↓·OBV↑ — 매집 가능성'
@@ -69,7 +74,7 @@ def analyze(df):
         sig, ph = '부정', '가격·OBV 동반 하락 — 하락 추세 확인'
     else:
         sig, ph = '긍정', '가격·OBV 동반 상승 — 상승 추세 확인'
-    out['와이코프·거래량'] = (sig, f"{ph}. 20일 수익률 {px_ch:+.1%}, 최근 5일 거래량 50일 평균의 {vr:.1f}배")
+    out['와이코프·거래량'] = (sig, f"{ph}. {ob}{u} 수익률 {px_ch:+.1%}, 최근 5{u} 거래량 50{u} 평균의 {vr:.1f}배")
     return out, df['timestamp'].iloc[-1], float(last)
 
 if __name__ == '__main__':
