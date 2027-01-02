@@ -1,10 +1,7 @@
 {
- "run_at": "2027-01-01T02:06:25.423768Z",
- "errors": [
-  "kr listing fdr: KRX has temporarily restricted access from this IP (usually for 1 day) because it detected bulk automated requests. Wait until the restriction ends, then request fewer symbols and shorter periods. KRX 가 자동화된 대량 조회를 감지해 이 IP 의 접속을 일시적으로 제한했습니다(보통 1일). 제한이 풀린 뒤 종목 수와 기간을 줄여 조회하세요.",
-  "kr listing pykrx: \"None of [Index(['종가', '시가총액', '거래량', '거래대금'], dtype='object')] are in the [columns]\""
- ],
- "kr_universe_source": "yfinance",
+ "run_at": "2027-01-02T02:11:32.530720Z",
+ "errors": [],
+ "kr_universe_source": "fdr",
  "fetched": 219,
  "missing": [
   "ANT"
